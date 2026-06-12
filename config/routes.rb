@@ -12,5 +12,6 @@ Rails.application.routes.draw do
   # Defines the root path route ("/")
   # root "posts#index"
 
-  get "user", to: "users#index"
+  # [BUG1] => "user" becomes "users"
+  get "users", to: "users#index"
 end
